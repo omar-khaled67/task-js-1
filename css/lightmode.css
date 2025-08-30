@@ -1,0 +1,168 @@
+*{
+    
+    box-sizing: border-box;
+      font-family: "Inter", sans-serif;
+      margin: 0;
+      padding: 0;
+}
+:root{
+    --firtcolor:white;
+    --secondcolor:#111827;
+    --thirdcolor:#b23434;
+
+}
+
+div#all_custome_div{
+    background-color: rgba(0, 0, 0,.5);
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    z-index: 1000;
+
+}
+div#custome_div{
+    width: 30%;
+    height: 100vh;
+    background-color: white;
+    position: fixed;
+    right: 0px;
+    
+    display: none;
+   z-index: 500;
+}
+#custome_div button{
+    border: 1px solid var(--firtcolor);
+    background-color: var(--firtcolor);
+    position: absolute;
+    right: 0px;
+}
+#custome_div button i{
+    font-size: 20px;
+    padding: 20px;
+   
+}
+#custome_div input{
+
+    width: 70px;
+    height: 70px;
+    
+    border: 1px solid var(--secondcolor);
+
+    border-radius: 100px;
+    position: absolute;
+    top: 30%;
+    left: 50%;
+
+    
+   
+}
+
+nav{
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    background-color: var(--firtcolor);
+    
+    
+   
+   
+    
+}
+nav button{
+    border: 1px solid var(--firtcolor);
+    background-color: var(--firtcolor);
+
+
+}
+nav button i{
+    font-size: 20px;
+    padding: 20px;
+    color:var(--secondcolor);
+
+}
+header{
+    background-color: #3d7a81;
+    width: 100%;
+    height: 400px;
+    position: relative;
+
+}
+header img{
+    position: absolute;
+    top: 100px;
+    left: 540px;
+    border-radius: 20px;
+}
+
+header #but1{
+   padding: 5px 30px;
+   border: 1px solid #111827;
+   background-color: #111827;
+   border-radius:20px ;
+   position: fixed;
+   z-index: 1000;
+   color: aliceblue;
+   
+
+}
+header #but1 i{
+   color: white;
+   font-size: 20px;
+
+} 
+header #but2{
+   
+  position: absolute;
+   top: 200px;
+   left: 200px;
+   padding: 50px 80px;
+   font-size: larger;
+   background-color: var(--thirdcolor);
+   border: 2px solid var(--secondcolor);
+   border-radius: 20px;
+
+
+
+
+} 
+main{
+    padding: 20px;
+    background-color: var(--firtcolor);
+   
+
+    
+}
+main h1{
+
+    padding: 10px;
+    
+    
+}
+main ul{
+    
+
+}
+main ul li{
+    list-style-type:none;
+    padding: 20px;
+
+}
+main ul li a{
+    text-decoration: none;
+    padding: 20px;
+    color: rgb(120, 120, 120);
+    
+}
+
+footer{
+    background-color: #111827;
+    width: 100%;
+    height: 600px;
+}
+footer h2{
+   color: rgb(120, 120, 120);
+   padding: 100px;
+}
